@@ -1,0 +1,5 @@
+# Aucune conversion de fins de ligne : les fichiers sont versionnés tels quels (scènes Unity, script .bat en CRLF)
+* -text
+
+# Le paquet Vuforia dépasse la limite de 100 Mo de GitHub : il passe par Git LFS
+*.tgz filter=lfs diff=lfs merge=lfs -text
