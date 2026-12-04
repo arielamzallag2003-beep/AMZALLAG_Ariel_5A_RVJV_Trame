@@ -1,6 +1,6 @@
 # Trame : échos sur le Void
 
-Projet final du cours « Réalité virtuelle et augmentée » (ESGI, 5e année RVJV).
+Projet du cours « Réalité virtuelle et augmentée » (ESGI, 5e année RVJV).
 Auteur : Ariel AMZALLAG.
 
 Le projet contient deux scènes Unity qui montrent la même simulation sonore :
