@@ -1,0 +1,26 @@
+# Dossiers que Unity régénère
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Bb]uild/
+/[Bb]uilds/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Cache de Vuforia en mode Play
+/QCAR/
+
+# Fichiers de projet régénérés par Unity et les éditeurs de code
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+/.vs/
+/.vscode/
+/.idea/
+.vsconfig
+
+# Python
+__pycache__/

@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Matiere_Colonne
+  m_Shader: {fileID: 4800000, guid: 2d75135e6a79c11408fb938f7ba24a9e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _Base: 1.6
+    - _BordDefait: 0
+    - _Bruit: 0
+    - _Cylindre: 1
+    - _DebutBord: 0.6
+    - _DebutDefait: 0.4
+    - _DemiHauteur: 1
+    - _Echelle: 0.45
+    - _HautDefait: 0
+    - _Lisse: 0.25
+    - _Lueur: 0.1
+    - _Pas: 0.031
+    - _Rayon: 0.45
+    - _Souffle: 0
+    m_Colors:
+    - _Couleur: {r: 0.46, g: 0.45, b: 0.48, a: 1}
+    - _CouleurFil: {r: 0.38, g: 0.39, b: 0.44, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
